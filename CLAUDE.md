@@ -1,1 +1,0 @@
-Richieste, problemi e decisioni da prendere non si scrivono in chat: si aprono come issue in officinatributaria/cruscotto con `gh issue create --repo officinatributaria/cruscotto --label agente --label progetto:pretorio-rilasci --label per:rocky` (oppure `per:roberto`; tipo `richiesta`, `problema` o `decisione`). Le regole sono nella pagina Regole del cruscotto.
